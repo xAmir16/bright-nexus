@@ -1,4 +1,4 @@
 # bright-nexus
 
-Development progress: step 2 of 5.
+Development progress: step 3 of 5.
 Language: rust.
